@@ -1,0 +1,21 @@
+img {
+  width: 90px;
+  height: 90px;
+  float: left;
+}
+
+#idCard {
+  border: 5px solid black;
+  height: 14em;
+  width: 25em;
+  background-color:pink;
+  font-family: Verdana;
+  color:black;
+  margin:20px auto;
+}
+
+body{
+  background-color: #6fa9c2;
+  text-align: center;
+  font-family: Georgia, serif;
+}
